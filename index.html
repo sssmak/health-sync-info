@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Health Sync</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f9faf7; --text: #192f2d; --body: #405551; --accent: #147361; --line: #d7e1dc }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #12201f; --text: #edf6f1; --body: #c1d3cf; --accent: #80dbc2; --line: #344a45 }
+    }
+    body { margin: 0; background: var(--bg); color: var(--body); font: 1.05rem/1.6 system-ui, sans-serif }
+    main { max-width: 37rem; margin: auto; padding: clamp(2.5rem,10vh,6rem) 1.5rem }
+    h1, h2 { color: var(--text); line-height: 1.2; margin: 0; letter-spacing: -.035em }
+    h1 { font-size: clamp(2.5rem,8vw,3.3rem) }
+    h2 { font-size: 1.35rem }
+    p { margin: .65rem 0 0 }
+    section { margin-top: 2rem; padding-top: 1.7rem; border-top: 1px solid var(--line) }
+    section:target { border-color: var(--accent) }
+    section:target h2, svg { color: var(--accent) }
+    svg { margin-bottom: 1rem }
+  </style>
+</head>
+<body>
+  <main>
+    <svg aria-hidden="true" width="56" height="32" viewBox="0 0 56 32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h12l6-13 9 24 7-17 4 6h12"/></svg>
+    <h1>Health Sync</h1>
+    <p>Imports Oura data into Obsidian.</p>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>I track sleep, readiness and activity in a private vault. Records and synced or backup copies stay until I delete them. No data sales. I can revoke access in Oura.</p>
+    </section>
+    <section id="terms">
+      <h2>Terms of Service</h2>
+      <p>Personal use only. Third-party providers disclaim all warranties, including merchantability, fitness for a particular purpose and non-infringement, and accept no liability for indirect, special, consequential or punitive damages.</p>
+    </section>
+  </main>
+</body>
+</html>
